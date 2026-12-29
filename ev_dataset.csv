@@ -1,0 +1,6 @@
+model,manufacturer,curb_mass_kg,battery_kwh,cd,frontal_area_m2,fr,notes
+Baseline Dummy EV,Reference (PDF),1215,45.0,0.28,1.98,0.012,Default dummy values from assignment PDF for verification
+MG4 EV Standard,MG,1655,51.0,0.27,2.24,0.011,Typical compact electric hatchback
+BYD Atto 3 Standard,BYD,1750,50.0,0.29,2.35,0.012,Compact electric SUV
+Tesla Model 3 RWD,Tesla,1765,60.0,0.22,2.22,0.011,High-efficiency aerodynamic sedan
+Hyundai Ioniq 5 Standard,Hyundai,1910,58.0,0.29,2.50,0.012,Mid-size electric crossover
